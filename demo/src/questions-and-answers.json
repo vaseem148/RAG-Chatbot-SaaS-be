@@ -1,0 +1,9 @@
+[
+  {"q": "Is there a discount for students?", "a": "Yes. Students pay ₹100 less a month for Nest 100, for 12 months. Show a valid student card in a Kuruvi shop or upload it in the app."},
+  {"q": "Can I use my own router?", "a": "Yes. Tell us in the app under My Wi-Fi, and we send you the sign-in data for your router. We cannot help with settings of routers from other companies. You then pay no deposit."},
+  {"q": "Do your technicians come on Sundays?", "a": "Yes, on Sundays from 10:00 to 16:00. A visit on Sunday costs nothing extra."},
+  {"q": "How do I reach a person?", "a": "Call 1800 000 0117, every day from 7:00 to 23:00. The call is free. You can also write to help@kuruvi.example, and we answer within one working day."},
+  {"q": "Can I get a phone number with my line?", "a": "Yes. The Voice line costs ₹99 a month. You get a new number or bring your landline number with you. Moving a number takes about 7 working days."},
+  {"q": "Is there a contract period?", "a": "No. You can leave at any time with 7 days' notice."},
+  {"q": "Which languages does your support speak?", "a": "Our people on the phone speak Tamil, English, Hindi, Telugu and Malayalam."}
+]

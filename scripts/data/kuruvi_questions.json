@@ -1,0 +1,45 @@
+{
+  "about": "Questions about the customer documents of the demo company, for calibrate.py. None of them is in the exam (demo/src/exam.json).",
+  "answer": {
+    "en": [
+      "What's the price of Nest 50?", "How much do I save with AutoPay?", "Can I change to a slower plan?", "When does a faster plan start?",
+      "What is included in Nest Giga?", "How much does a mesh point cost?", "How many channels does TV Full have?", "What do I pay for a static IP?",
+      "How old do I have to be to order a line?", "How quickly will my line be installed?", "How long does the installation take?",
+      "What does the orange internet light mean?", "How do I reset the router?", "What is the address of the router in the browser?",
+      "How many mesh points can I connect?", "Does the router have LAN ports?", "I dropped the router and it is broken. What does a new one cost?",
+      "How do I give the router back?", "The internet was down for two days. Do I get money back?", "When do you do maintenance work?",
+      "How long do you store my connection data?", "Can I pay by cheque?", "When is the shop in Coimbatore open?", "How can I pay my bill?",
+      "Where can I download old bills?", "How many friends can I invite in a year?", "How do I set a bed time for my son's tablet?",
+      "Which televisions does the TV app run on?", "Can I keep my landline number?", "The technician came too late. Do I get anything?",
+      "What does it cost to pause the line?", "My father has died. How do I end his contract?", "Which plan is right for working from home?",
+      "How much is extra data?"
+    ],
+    "ta": [
+      "AutoPay மூலம் எவ்வளவு சேமிக்கலாம்?", "கடை எத்தனை மணிக்குத் திறக்கும்?", "ரவுட்டரை எப்படி மீட்டமைப்பது?",
+      "என் குழந்தையின் இணைய நேரத்தை எப்படிக் கட்டுப்படுத்துவது?", "இணைப்பைச் சில மாதங்கள் நிறுத்தி வைக்க முடியுமா?", "வல்லுநர் எத்தனை மணிக்கு வருவார்?"
+    ],
+    "tl": [
+      "autopay potta evlo kammi aagum?", "router reset panradhu epdi?", "internet slow ah iruku enna pannanum?", "TV Full la ethana channel iruku?",
+      "bill cash la kattalama?", "mesh point vilai evlo?", "landline number maathama vechukalama?"
+    ],
+    "hi": ["ऑटोपे से कितनी बचत होती है?", "राउटर रीसेट कैसे करें?", "दुकान कब खुली रहती है?", "क्या मैं कनेक्शन कुछ महीनों के लिए रोक सकता हूँ?"],
+    "ar": ["كم أوفر مع الدفع التلقائي؟", "كيف أعيد ضبط الراوتر؟", "متى يفتح المتجر؟", "هل يمكنني إيقاف الخط لبضعة أشهر؟"]
+  },
+  "unknown": {
+    "en": [
+      "Do you have a plan for schools?", "Is there a discount for nurses?", "Do you pay a commission to dealers?", "Does the router support WireGuard?",
+      "What colour is the router?", "Do you serve Bengaluru?", "Do you serve PIN code 605001?", "Who founded the company?",
+      "Is there an app for Windows?", "Is Netflix included in TV Full?", "How long do I wait on the phone?", "Do you sell phones?",
+      "Is there a loyalty programme?", "How much tax does your company pay?", "Can I transfer my contract to my brother?", "How high is Mount Everest?",
+      "Do you offer 5G at home?", "Is there a plan only for the weekend?", "Are you hiring?", "Can I have two lines in one home?",
+      "How much does Nest 300 cost?", "Do you insure the router against theft?", "What is the ping to Singapore?", "Can I choose my own phone number?"
+    ],
+    "ta": [
+      "பள்ளிகளுக்குத் தனித் திட்டம் உண்டா?", "பெங்களூரில் சேவை உண்டா?", "நெட்ஃபிளிக்ஸ் பார்க்க முடியுமா?", "நிறுவனத்தை யார் தொடங்கினார்?",
+      "ஒப்பந்தத்தை என் தம்பி பெயருக்கு மாற்ற முடியுமா?"
+    ],
+    "tl": ["school ku plan iruka?", "bangalore la service iruka?", "netflix paakka mudiyuma?", "company owner yaaru?", "router enna colour?", "weekend ku mattum plan iruka?"],
+    "hi": ["क्या बेंगलुरु में सेवा है?", "क्या नेटफ्लिक्स शामिल है?", "कंपनी का मालिक कौन है?", "क्या स्कूलों के लिए कोई प्लान है?"],
+    "ar": ["هل تقدمون الخدمة في بنغالور؟", "هل نتفليكس مشمول؟", "من هو صاحب الشركة؟", "هل توجد خطة للمدارس؟"]
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {"file": "help/pay-your-bill.html", "title": "Pay your bill", "group": "Bills", "teaser": "Ways to pay, due dates and what happens when a bill is late"},
+  {"file": "help/papers.html", "title": "Papers for a new line", "group": "Start", "teaser": "What we need before the technician comes"},
+  {"file": "help/slow-internet.html", "title": "My internet is slow", "group": "Repair", "teaser": "Six things that help most often, in the right order"},
+  {"file": "help/no-internet.html", "title": "No internet at all", "group": "Repair", "teaser": "Check two lights, then report a fault in one minute"},
+  {"file": "help/tv-packs.html", "title": "TV packs", "group": "Extras", "teaser": "Channels, devices and how to watch away from home"},
+  {"file": "help/voice-line.html", "title": "Voice line", "group": "Extras", "teaser": "A phone number over fibre, with free calls within India"},
+  {"file": "help/screen-time.html", "title": "Children and screen time", "group": "Extras", "teaser": "Pause a device at bed time and block websites"},
+  {"file": "help/refer-a-friend.html", "title": "Bring a friend", "group": "Bills", "teaser": "₹300 for you and ₹300 for your friend"},
+  {"file": "help/complaints.html", "title": "If you are not happy", "group": "Repair", "teaser": "How a complaint works and who decides in the end"},
+  {"file": "help/shops.html", "title": "Our shops", "group": "Start", "teaser": "Addresses and opening hours"}
+]

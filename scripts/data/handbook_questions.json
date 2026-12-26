@@ -1,0 +1,57 @@
+{
+  "about": "Questions about the staff handbook of the demo company. calibrate.py learns from them when Sanad should answer. The exam of the customer bot (demo/src/exam.json) is kept apart: it only measures.",
+  "answer": {
+    "en": [
+      "How many days of casual leave do I get?", "When are salaries paid?", "Can I work from home?", "How long is maternity leave?",
+      "What do I get for a night on call?", "How much notice do I have to give after the probation time?", "Can my parents be insured too?",
+      "How much may a hotel in Chennai cost?", "What do I get per kilometre with my own motorbike?", "Whom do I call when I lose my laptop?",
+      "How long must my password be?", "Is the office closed on Deepavali?", "When are the shops open on New Year's Day?",
+      "How many days of leave can I take over into the next year?", "When do I need a doctor's note?", "How much do I get for recommending a new colleague?",
+      "Is there money for books and courses?", "How is overtime paid?", "How long does the probation last?", "When is the roster published?",
+      "From when does a pay rise apply?", "How much can I spend on food when I travel for work?", "Can I report bullying without giving my name?",
+      "Do I have to wear a helmet on a ladder?"
+    ],
+    "ta": [
+      "சாதாரண விடுப்பு எத்தனை நாட்கள்?", "சம்பளம் எப்போது வரும்?", "வீட்டிலிருந்து வேலை செய்யலாமா?", "தீபாவளி அன்று அலுவலகம் திறந்திருக்குமா?",
+      "என் பெற்றோருக்கும் காப்பீடு கிடைக்குமா?", "மடிக்கணினி தொலைந்தால் யாரை அழைக்க வேண்டும்?", "கூடுதல் நேர வேலைக்கு எப்படி சம்பளம்?", "மகப்பேறு விடுப்பு எத்தனை வாரம்?"
+    ],
+    "tl": [
+      "casual leave ethana naal iruku?", "salary eppo varum?", "veetla irundhu velai seiyalama?", "deepavali ku office leave ah?",
+      "laptop tholanja yaara koopidanum?", "parents ku insurance iruka?", "overtime ku evlo tharuvinga?", "probation evlo maasam?",
+      "night duty ku evlo panam?", "password ethana ezhuthu irukanum?"
+    ],
+    "hi": [
+      "आकस्मिक छुट्टी कितने दिन की होती है?", "वेतन कब मिलता है?", "क्या मैं घर से काम कर सकता हूँ?", "ओवरटाइम का भुगतान कैसे होता है?",
+      "लैपटॉप खो जाए तो किसे फ़ोन करें?", "मातृत्व अवकाश कितने हफ़्ते का है?"
+    ],
+    "ar": [
+      "كم عدد أيام الإجازة العارضة؟", "متى تُدفع الرواتب؟", "هل يمكنني العمل من المنزل؟", "كم مدة فترة التجربة؟",
+      "بمن أتصل إذا فقدت الحاسوب المحمول؟", "كيف يُدفع أجر العمل الإضافي؟"
+    ]
+  },
+  "unknown": {
+    "en": [
+      "Can I bring my dog to the office?", "Do I get a day off when I move house?", "Does the company pay for a gym?", "Who is the head of the HR department?",
+      "Is there a company car for managers?", "Can I get an advance on my salary?", "What is the dress code in the office?", "Do we get a bonus at Pongal?",
+      "Is dental treatment covered by the insurance?", "Can I take a sabbatical?", "How much does the company pay into my pension?",
+      "Does the company pay for my internet at home?", "What does lunch in the canteen cost?", "Can I get a standing desk?",
+      "When is the company party?", "How do I book a meeting room?", "How many people work here?", "May I have a second job?"
+    ],
+    "ta": [
+      "அலுவலகத்திற்கு நாயை அழைத்து வரலாமா?", "பொங்கல் போனஸ் உண்டா?", "சம்பள முன்பணம் கிடைக்குமா?", "உணவகத்தில் மதிய உணவு எவ்வளவு?",
+      "அலுவலக உடை விதி என்ன?", "மேலாளர்களுக்கு நிறுவன கார் உண்டா?"
+    ],
+    "tl": [
+      "office ku naai kooti varalama?", "pongal bonus iruka?", "salary advance kidaikuma?", "canteen la enna saapadu?",
+      "office la dress code enna?", "gym ku company panam tharuma?", "HR head yaaru?"
+    ],
+    "hi": [
+      "क्या मैं दफ़्तर में कुत्ता ला सकता हूँ?", "क्या दिवाली पर बोनस मिलता है?", "क्या वेतन का एडवांस मिल सकता है?", "दफ़्तर का ड्रेस कोड क्या है?",
+      "कैंटीन में खाना कितने का है?"
+    ],
+    "ar": [
+      "هل يمكنني إحضار كلبي إلى المكتب؟", "هل توجد مكافأة في العيد؟", "هل يمكن الحصول على سلفة من الراتب؟", "ما هو الزي المطلوب في المكتب؟",
+      "كم سعر الغداء في المطعم؟"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+[project]
+name = "sanad-api"
+version = "1.0.0"
+description = "Sanad: a chatbot for any website that shows the sentence behind every answer, and says so when it does not know"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "fastapi>=0.168",
+    "uvicorn[standard]>=0.58",
+    "pydantic>=2.14",
+    "pydantic-settings>=2.16",
+    "email-validator>=2.4",
+    "python-multipart>=0.0.35",
+    "asyncpg>=0.32",
+    "argon2-cffi>=25.1",
+    "structlog>=26.1",
+    "httpx>=0.28.1",
+    "anthropic>=2.22",
+    "numpy>=2.5",
+    "onnxruntime>=1.27",
+    "tokenizers>=0.23,<1",      # 1.0 no longer says where a token stands in the text
+    "snowballstemmer>=3.0",
+    "pypdfium2>=5.0",
+    "pillow>=12.0",
+    "lxml>=6.0",
+    "openpyxl>=3.1.5",
+    "markdown-it-py>=4.0",
+]
+
+[dependency-groups]
+dev = [
+    "pgserver>=0.1.4",
+    "psutil>=7.0",
+    "pytest>=9.2",
+    "pytest-asyncio>=1.5",
+    "hypothesis>=6.177",
+    "ruff>=0.17.7",
+    "mypy>=2.5",
+    "asyncpg-stubs>=0.30.0",
+    "types-psutil>=7.0",
+    "types-openpyxl>=3.1.5",
+    "lxml-stubs>=0.5",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".pgdata", ".cache"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "B", "UP", "SIM", "C4", "RUF", "ASYNC", "S", "PL", "PT", "N", "A", "BLE", "DTZ", "T20",
+]
+ignore = [
+    "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR0917", "PLR2004", # thresholds and branches are the subject here
+    "PLW2901", "RUF007", # loop variables may be tidied up in place
+    "N818",    # errors are named after what went wrong: raise NotFound("This bot")
+    "PLC0415", # heavy modules are imported where they are needed
+    "E501",    # the formatter decides; SQL and phrases may be longer
+    "S608",    # names in a query come from our own code, values are always parameters
+    "S101",    # asserts document invariants
+    "RUF001", "RUF002", "RUF003", # Tamil, Arabic and typographic characters are intentional
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "PLR", "ASYNC", "DTZ", "BLE", "N", "T20"]
+"scripts/**" = ["T20", "S", "DTZ", "BLE", "PLR", "ASYNC"]
+"sanad/demo/**" = ["S311", "T20"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+plugins = ["pydantic.mypy"]
+exclude = ["^\\.pgdata/", "^\\.cache/"]
+
+[[tool.mypy.overrides]]
+module = ["pgserver.*", "onnxruntime.*", "pypdfium2.*", "snowballstemmer.*", "tokenizers.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-ra --strict-markers"
+markers = ["models: needs the local models (downloaded once, about 520 MB)"]
